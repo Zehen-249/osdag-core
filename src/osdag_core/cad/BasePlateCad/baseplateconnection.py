@@ -1535,7 +1535,6 @@ if __name__ == '__main__':
     from ..items.filletweld import FilletWeld
     from ..items.groove_weld import GrooveWeld
     from ..items.concrete import Concrete
-    from ..BasePlateCad.test_nb import NutBoltArray
     from ..items.anchor_bolt import *
     from ..items.nut import Nut
     from ..items.stiffener_plate import StiffenerPlate
