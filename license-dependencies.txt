@@ -39,42 +39,6 @@ License: BSD 3-Clause License
 Link to Dependency: https://github.com/numpy/numpy
 Link to License: https://opensource.org/licenses/BSD-3-Clause
 
-Package: pandas
-Source: conda-forge
-License: BSD 3-Clause License
-Link to Dependency: https://github.com/pandas-dev/pandas
-Link to License: https://opensource.org/licenses/BSD-3-Clause
-
-Package: openpyxl
-Source: conda-forge
-License: MIT
-Link to Dependency: https://foss.heptapod.net/openpyxl/openpyxl
-Link to License: https://opensource.org/licenses/MIT
-
-Package: pyside6
-Source: conda-forge
-License: GNU Lesser General Public License v3 (LGPL-3.0)
-Link to Dependency: https://wiki.qt.io/Qt_for_Python
-Link to License: https://www.gnu.org/licenses/lgpl-3.0.html
-
-Package: pythonocc-core
-Source: conda-forge
-License: GNU Lesser General Public License v3 (LGPL-3.0)
-Link to Dependency: https://github.com/tpaviot/pythonocc-core
-Link to License: https://www.gnu.org/licenses/lgpl-3.0.html
-
-Package: smesh
-Source: conda-forge
-License: GNU Lesser General Public License v2.1 or later (LGPL-2.1+)
-Link to Dependency: https://github.com/SalomePlatform/smesh
-Link to License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
-
-Package: markdown
-Source: conda-forge
-License: BSD 3-Clause License
-Link to Dependency: https://github.com/Python-Markdown/markdown
-Link to License: https://opensource.org/licenses/BSD-3-Clause
-
 Package: click
 Source: conda-forge
 License: BSD 3-Clause License
@@ -87,17 +51,6 @@ License: MIT
 Link to Dependency: https://github.com/yaml/pyyaml
 Link to License: https://opensource.org/licenses/MIT
 
-Package: sqlite
-Source: conda-forge
-License: Public Domain
-Link to Dependency: https://www.sqlite.org/index.html
-Link to License: https://www.sqlite.org/copyright.html
-
-Package: tbb (Threading Building Blocks)
-Source: conda-forge
-License: Apache License 2.0
-Link to Dependency: https://github.com/oneapi-src/oneTBB
-Link to License: https://www.apache.org/licenses/LICENSE-2.0
 
 ----------------------------------------------------------------
 LaTeX Environment

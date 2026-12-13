@@ -56,15 +56,15 @@ requirements:
     - conda-forge::wheel
     - conda-forge::pip
   run:
-    - conda-forge::python>=3.10,<3.13
+    - conda-forge::python>=3.11,<3.13
+    - conda-forge::pip
+    - conda-forge::pythonocc-core
     - conda-forge::numpy
-    - conda-forge::pandas
     - conda-forge::pylatex
-    - conda-forge::pyside6
+    - conda-forge::ifcopenshell
     - osdag::osdag_latex_env
     - conda-forge::click
     - conda-forge::pyyaml
-    - conda-forge::sqlite
 
 test:
   # Some packages might need a `test/commands` key to check CLI.

@@ -6,7 +6,6 @@ Started on 01 - Nov - 2018
 """
 import math
 from ...Common import *
-import pandas as pd
 # from ...Common import KEY_DP_FAB_SHOP
 
 
@@ -916,8 +915,8 @@ class IS800_2007(object):
 }
         slenderness_ratios = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150, 160, 170, 180, 190, 200, 210,
                       220, 230, 240, 250] 
-        df = pd.DataFrame(data, index=slenderness_ratios)
-        return df  
+        # {f_y: {slenderness_ratio: f_cd}}, indexed as table[f_y][slenderness_ratio]
+        return {fy: dict(zip(slenderness_ratios, fcd)) for fy, fcd in data.items()}  
         
     
 

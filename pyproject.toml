@@ -1,11 +1,16 @@
 [build-system]
 requires = ["setuptools >= 61.0", "setuptools_scm >= 8.0"]
 build-backend = "setuptools.build_meta"
-include-package-date = true
+
+[tool.setuptools_scm]
+
+[tool.setuptools]
+include-package-data = true
 
 [tool.setuptools.packages.find]
 namespaces = true
 where = ["src"]
+include = ["osdag_core*"]
 
 [tool.setuptools.package-data]
 "osdag_core.data.doc" = ["**/*.MD", "**/*.md", "**/*.TXT", "**/*.txt"]
@@ -21,11 +26,9 @@ dependencies = [
     "numpy", 
     "PyYaml", 
     "Click",
-    "pandas",
-    "sqlite",
-    "PySide6"
+    "ifcopenshell"
 ]
-requires-python = ">= 3.10,<3.13"
+requires-python = ">= 3.11,<3.13"
 description = "Open steel design and graphics"
 readme = "README.md"
 license = {file = "LICENSE"}

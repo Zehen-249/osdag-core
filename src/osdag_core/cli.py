@@ -2,7 +2,7 @@ import os
 import platform
 import click
 import yaml
-import pandas as pd
+import csv
 from pathlib import Path
 from osdag_core.design_type.connection.fin_plate_connection import FinPlateConnection
 from osdag_core.design_type.connection.cleat_angle_connection import CleatAngleConnection
@@ -109,8 +109,8 @@ def _get_output_dictionary(module: Main) -> dict:
 
 def _generate_csv(output_dictionary: dict, output_file: str):
     """save the output dictionary to a csv file"""
-    df = pd.DataFrame(output_dictionary.items())
-    df.to_csv(output_file, index=False, header=None)
+    with open(output_file, 'w', newline='', encoding='utf-8') as f:
+        csv.writer(f).writerows(output_dictionary.items())
 
 
 def _generate_report(module: Main, output_file: Path):

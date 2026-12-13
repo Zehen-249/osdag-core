@@ -1,0 +1,18 @@
+name: osdag-core-env
+
+channels:
+  - osdag
+  - conda-forge
+
+dependencies:
+  - python>=3.11,<3.13
+  - pip
+  - pythonocc-core
+  - ifcopenshell
+  - numpy
+  - pylatex
+  - osdag_latex_env
+  - click
+  - pyyaml
+  - pip:
+    - -e .
