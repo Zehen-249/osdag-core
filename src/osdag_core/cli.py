@@ -269,7 +269,7 @@ def run_module(*args, **kargs) -> dict:
 
 
 # --- Main CLI group ---
-help_msg = """\b
+help_msg = """
 ==================================================
 Osdag Steel Design and Graphics Application
 
@@ -289,8 +289,9 @@ Examples:
 
 
 @click.group(invoke_without_command=True,
-             help="\n\bOsdag Application. Run 'osdag-cli run module' for command-line tools.\n",
-             epilog=help_msg,
+             help="Osdag Application. Run 'osdag-cli run module' for command-line tools.",
+             # \b per paragraph stops click re-wrapping it
+             epilog="\n\n".join("\b\n" + p for p in help_msg.strip().split("\n\n")),
              context_settings=dict(help_option_names=['-h', '--help']),
              )
 @click.pass_context
@@ -300,7 +301,7 @@ def main(ctx):
 
 
 # --- CLI group ---
-@main.group(help="\n\bRun CLI mode (use subcommands like 'module').\n",
+@main.group(help="Run CLI mode (use subcommands like 'module').",
             context_settings=dict(help_option_names=['-h', '--help']),
             )
 def run():
@@ -308,7 +309,7 @@ def run():
 
 
 # --- Subcommand: run ---
-@run.command(help="\n\b(run osdag modules)\n",
+@run.command(help="(run osdag modules)",
              context_settings=dict(help_option_names=['-h', '--help']),
              )
 @click.option("-i", "--input", "input_path",
